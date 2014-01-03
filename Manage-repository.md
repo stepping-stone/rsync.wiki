@@ -1,6 +1,6 @@
 # Checkout
 
-  git clone https://github.com/stepping-stone/rsync.git
+    git clone https://github.com/stepping-stone/rsync.git
 
 # Update from upstream
 
